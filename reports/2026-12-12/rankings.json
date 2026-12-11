@@ -1,0 +1,594 @@
+{
+  "snapshot_date": "2026-12-12",
+  "generated_at": "2026-12-11T18:37:44.122Z",
+  "snapshot_date_timezone": "Asia/Shanghai",
+  "mode": "live",
+  "ranking": "period stars descending; ties preserve GitHub rank; all listed repositories retained",
+  "boards": {
+    "daily": {
+      "source_url": "https://github.com/trending?since=daily",
+      "fetched_at": "2026-12-11T18:37:43.821Z",
+      "count": 15,
+      "source_html_sha256": "fa6be8d55f9ef7e0824ec02b5ec32db11215577f3ef4cd98d5e2425651ebabdc",
+      "rows": [
+        {
+          "rank": 1,
+          "github_rank": 3,
+          "repository": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "stars_gained": 1555,
+          "growth_text": "1,555 stars today",
+          "total_stars": 22883,
+          "language": "Python",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+        },
+        {
+          "rank": 2,
+          "github_rank": 13,
+          "repository": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "stars_gained": 1312,
+          "growth_text": "1,312 stars today",
+          "total_stars": 12022,
+          "language": "CSS",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+        },
+        {
+          "rank": 3,
+          "github_rank": 6,
+          "repository": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "stars_gained": 1288,
+          "growth_text": "1,288 stars today",
+          "total_stars": 70689,
+          "language": "Python",
+          "description": "Hindsight: Agent Memory That Learns"
+        },
+        {
+          "rank": 4,
+          "github_rank": 14,
+          "repository": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "stars_gained": 1078,
+          "growth_text": "1,078 stars today",
+          "total_stars": 5281,
+          "language": "Rust",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+        },
+        {
+          "rank": 5,
+          "github_rank": 4,
+          "repository": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "stars_gained": 673,
+          "growth_text": "673 stars today",
+          "total_stars": 92823,
+          "language": "TypeScript",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        },
+        {
+          "rank": 6,
+          "github_rank": 10,
+          "repository": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "stars_gained": 645,
+          "growth_text": "645 stars today",
+          "total_stars": 209160,
+          "language": "JavaScript",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+        },
+        {
+          "rank": 7,
+          "github_rank": 15,
+          "repository": "xtool-org/xtool",
+          "url": "https://github.com/xtool-org/xtool",
+          "stars_gained": 531,
+          "growth_text": "531 stars today",
+          "total_stars": 17354,
+          "language": "Swift",
+          "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+        },
+        {
+          "rank": 8,
+          "github_rank": 1,
+          "repository": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "stars_gained": 469,
+          "growth_text": "469 stars today",
+          "total_stars": 36473,
+          "language": "JavaScript",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+        },
+        {
+          "rank": 9,
+          "github_rank": 2,
+          "repository": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "stars_gained": 453,
+          "growth_text": "453 stars today",
+          "total_stars": 84878,
+          "language": "JavaScript",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+        },
+        {
+          "rank": 10,
+          "github_rank": 8,
+          "repository": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "stars_gained": 413,
+          "growth_text": "413 stars today",
+          "total_stars": 3286,
+          "language": "TypeScript",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+        },
+        {
+          "rank": 11,
+          "github_rank": 7,
+          "repository": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "stars_gained": 213,
+          "growth_text": "213 stars today",
+          "total_stars": 1476,
+          "language": "Python",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+        },
+        {
+          "rank": 12,
+          "github_rank": 5,
+          "repository": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "stars_gained": 175,
+          "growth_text": "175 stars today",
+          "total_stars": 23407,
+          "language": "Python",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+        },
+        {
+          "rank": 13,
+          "github_rank": 11,
+          "repository": "weave-os/router",
+          "url": "https://github.com/weave-os/router",
+          "stars_gained": 93,
+          "growth_text": "93 stars today",
+          "total_stars": 5956,
+          "language": "Go",
+          "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+        },
+        {
+          "rank": 14,
+          "github_rank": 12,
+          "repository": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "stars_gained": 47,
+          "growth_text": "47 stars today",
+          "total_stars": 2073,
+          "language": "Lua",
+          "description": ""
+        },
+        {
+          "rank": 15,
+          "github_rank": 9,
+          "repository": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "stars_gained": 24,
+          "growth_text": "24 stars today",
+          "total_stars": 9999,
+          "language": "Python",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+        }
+      ]
+    },
+    "weekly": {
+      "source_url": "https://github.com/trending?since=weekly",
+      "fetched_at": "2026-12-11T18:37:43.885Z",
+      "count": 18,
+      "source_html_sha256": "b73ab913bf06b69e4b0a686b3b06be3fd81d35086d003ac63d53a9246344266b",
+      "rows": [
+        {
+          "rank": 1,
+          "github_rank": 12,
+          "repository": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "stars_gained": 18651,
+          "growth_text": "18,651 stars this week",
+          "total_stars": 175476,
+          "language": "TypeScript",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+        },
+        {
+          "rank": 2,
+          "github_rank": 4,
+          "repository": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "stars_gained": 9398,
+          "growth_text": "9,398 stars this week",
+          "total_stars": 60544,
+          "language": "C++",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+        },
+        {
+          "rank": 3,
+          "github_rank": 6,
+          "repository": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "stars_gained": 6790,
+          "growth_text": "6,790 stars this week",
+          "total_stars": 139109,
+          "language": "",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+        },
+        {
+          "rank": 4,
+          "github_rank": 1,
+          "repository": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "stars_gained": 6347,
+          "growth_text": "6,347 stars this week",
+          "total_stars": 17411,
+          "language": "Rust",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        },
+        {
+          "rank": 5,
+          "github_rank": 3,
+          "repository": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "stars_gained": 5893,
+          "growth_text": "5,893 stars this week",
+          "total_stars": 22717,
+          "language": "TypeScript",
+          "description": "The Open Standard for Generative UI"
+        },
+        {
+          "rank": 6,
+          "github_rank": 7,
+          "repository": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "stars_gained": 3337,
+          "growth_text": "3,337 stars this week",
+          "total_stars": 10964,
+          "language": "Python",
+          "description": "Autonomous Hacking Agent for Red Team"
+        },
+        {
+          "rank": 7,
+          "github_rank": 5,
+          "repository": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "stars_gained": 2909,
+          "growth_text": "2,909 stars this week",
+          "total_stars": 23175,
+          "language": "Python",
+          "description": ""
+        },
+        {
+          "rank": 8,
+          "github_rank": 2,
+          "repository": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "stars_gained": 2859,
+          "growth_text": "2,859 stars this week",
+          "total_stars": 6048,
+          "language": "C++",
+          "description": "Local inference engine optimized for NVIDIA Blackwell"
+        },
+        {
+          "rank": 9,
+          "github_rank": 9,
+          "repository": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "stars_gained": 2610,
+          "growth_text": "2,610 stars this week",
+          "total_stars": 33747,
+          "language": "TypeScript",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+        },
+        {
+          "rank": 10,
+          "github_rank": 15,
+          "repository": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "stars_gained": 2496,
+          "growth_text": "2,496 stars this week",
+          "total_stars": 83349,
+          "language": "Python",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+        },
+        {
+          "rank": 11,
+          "github_rank": 16,
+          "repository": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "stars_gained": 2255,
+          "growth_text": "2,255 stars this week",
+          "total_stars": 10541,
+          "language": "Python",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+        },
+        {
+          "rank": 12,
+          "github_rank": 10,
+          "repository": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "stars_gained": 1916,
+          "growth_text": "1,916 stars this week",
+          "total_stars": 22883,
+          "language": "Python",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+        },
+        {
+          "rank": 13,
+          "github_rank": 17,
+          "repository": "dmtrKovalenko/fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "stars_gained": 1789,
+          "growth_text": "1,789 stars this week",
+          "total_stars": 6735,
+          "language": "Rust",
+          "description": "programmatic video rendering framework that is actually fast"
+        },
+        {
+          "rank": 14,
+          "github_rank": 13,
+          "repository": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "stars_gained": 1566,
+          "growth_text": "1,566 stars this week",
+          "total_stars": 92355,
+          "language": "C++",
+          "description": "Bitcoin Core integration/staging tree"
+        },
+        {
+          "rank": 15,
+          "github_rank": 14,
+          "repository": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "stars_gained": 1540,
+          "growth_text": "1,540 stars this week",
+          "total_stars": 33145,
+          "language": "JavaScript",
+          "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+        },
+        {
+          "rank": 16,
+          "github_rank": 11,
+          "repository": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "stars_gained": 1372,
+          "growth_text": "1,372 stars this week",
+          "total_stars": 4382,
+          "language": "TypeScript",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+        },
+        {
+          "rank": 17,
+          "github_rank": 8,
+          "repository": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "stars_gained": 1179,
+          "growth_text": "1,179 stars this week",
+          "total_stars": 25464,
+          "language": "Python",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+        },
+        {
+          "rank": 18,
+          "github_rank": 18,
+          "repository": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "stars_gained": 304,
+          "growth_text": "304 stars this week",
+          "total_stars": 2597,
+          "language": "Python",
+          "description": "A guide on how to use the Figma MCP server"
+        }
+      ]
+    },
+    "monthly": {
+      "source_url": "https://github.com/trending?since=monthly",
+      "fetched_at": "2026-12-11T18:37:44.122Z",
+      "count": 18,
+      "source_html_sha256": "7f7e8b72d021082ec1fbd29d6422cedca3d1c682bfca70b3c897fecb0d2c6551",
+      "rows": [
+        {
+          "rank": 1,
+          "github_rank": 10,
+          "repository": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "stars_gained": 41066,
+          "growth_text": "41,066 stars this month",
+          "total_stars": 96826,
+          "language": "TypeScript",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+        },
+        {
+          "rank": 2,
+          "github_rank": 1,
+          "repository": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "stars_gained": 34521,
+          "growth_text": "34,521 stars this month",
+          "total_stars": 37843,
+          "language": "Go",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        },
+        {
+          "rank": 3,
+          "github_rank": 2,
+          "repository": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "stars_gained": 32111,
+          "growth_text": "32,111 stars this month",
+          "total_stars": 37562,
+          "language": "Python",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+        },
+        {
+          "rank": 4,
+          "github_rank": 16,
+          "repository": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "stars_gained": 24535,
+          "growth_text": "24,535 stars this month",
+          "total_stars": 336374,
+          "language": "Shell",
+          "description": "An agentic skills framework & software development methodology that works."
+        },
+        {
+          "rank": 5,
+          "github_rank": 5,
+          "repository": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "stars_gained": 16266,
+          "growth_text": "16,266 stars this month",
+          "total_stars": 83497,
+          "language": "Python",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+        },
+        {
+          "rank": 6,
+          "github_rank": 12,
+          "repository": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "stars_gained": 15417,
+          "growth_text": "15,417 stars this month",
+          "total_stars": 207050,
+          "language": "Python",
+          "description": "Public repository for Agent Skills"
+        },
+        {
+          "rank": 7,
+          "github_rank": 7,
+          "repository": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "stars_gained": 14158,
+          "growth_text": "14,158 stars this month",
+          "total_stars": 72713,
+          "language": "Python",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+        },
+        {
+          "rank": 8,
+          "github_rank": 8,
+          "repository": "lemomo-ai/lemo-opuscar",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar",
+          "stars_gained": 13554,
+          "growth_text": "13,554 stars this month",
+          "total_stars": 28369,
+          "language": "JavaScript",
+          "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+        },
+        {
+          "rank": 9,
+          "github_rank": 15,
+          "repository": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "stars_gained": 11593,
+          "growth_text": "11,593 stars this month",
+          "total_stars": 76582,
+          "language": "Python",
+          "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+        },
+        {
+          "rank": 10,
+          "github_rank": 9,
+          "repository": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "stars_gained": 10809,
+          "growth_text": "10,809 stars this month",
+          "total_stars": 15950,
+          "language": "Python",
+          "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+        },
+        {
+          "rank": 11,
+          "github_rank": 3,
+          "repository": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "stars_gained": 9074,
+          "growth_text": "9,074 stars this month",
+          "total_stars": 17824,
+          "language": "TypeScript",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+        },
+        {
+          "rank": 12,
+          "github_rank": 4,
+          "repository": "backnotprop/plannotator",
+          "url": "https://github.com/backnotprop/plannotator",
+          "stars_gained": 7241,
+          "growth_text": "7,241 stars this month",
+          "total_stars": 17200,
+          "language": "TypeScript",
+          "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
+        },
+        {
+          "rank": 13,
+          "github_rank": 18,
+          "repository": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "stars_gained": 7199,
+          "growth_text": "7,199 stars this month",
+          "total_stars": 23299,
+          "language": "TypeScript",
+          "description": "Cursor plugin specification and official plugins"
+        },
+        {
+          "rank": 14,
+          "github_rank": 11,
+          "repository": "tradermonty/claude-trading-skills",
+          "url": "https://github.com/tradermonty/claude-trading-skills",
+          "stars_gained": 6808,
+          "growth_text": "6,808 stars this month",
+          "total_stars": 10623,
+          "language": "Python",
+          "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+        },
+        {
+          "rank": 15,
+          "github_rank": 6,
+          "repository": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic",
+          "stars_gained": 6655,
+          "growth_text": "6,655 stars this month",
+          "total_stars": 46768,
+          "language": "Python",
+          "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+        },
+        {
+          "rank": 16,
+          "github_rank": 14,
+          "repository": "obsidianmd/obsidian-skills",
+          "url": "https://github.com/obsidianmd/obsidian-skills",
+          "stars_gained": 6508,
+          "growth_text": "6,508 stars this month",
+          "total_stars": 58121,
+          "language": "Shell",
+          "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+        },
+        {
+          "rank": 17,
+          "github_rank": 17,
+          "repository": "LadybirdBrowser/ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "stars_gained": 4548,
+          "growth_text": "4,548 stars this month",
+          "total_stars": 71378,
+          "language": "Rust",
+          "description": "Truly independent web browser"
+        },
+        {
+          "rank": 18,
+          "github_rank": 13,
+          "repository": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "stars_gained": 4221,
+          "growth_text": "4,221 stars this month",
+          "total_stars": 6838,
+          "language": "TypeScript",
+          "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+        }
+      ]
+    }
+  }
+}
