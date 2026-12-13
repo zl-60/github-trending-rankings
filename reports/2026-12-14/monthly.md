@@ -1,0 +1,30 @@
+# 2026-12-14 GitHub Trending 月榜排名
+
+按各页面显示的对应周期新增 Star 数降序排列，保留全部上榜项目；同分保持 GitHub 原顺序。
+
+日期表示快照保存日（北京时间）。日、周、月的统计口径沿用 GitHub 页面，未重算自然日、自然周或自然月。
+
+## 月榜 · 18 个项目
+
+抓取时间：2026-12-13T16:36:30.211Z。
+
+| 增数排名 | 项目 | 本月新增 Star | 总 Star | 语言 | 简介 |
+| ---: | --- | ---: | ---: | --- | --- |
+| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 40,661 | 98,942 | TypeScript | The best way to control Claude Code, Codex and more from any computer or phone |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 36,633 | 39,960 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 32,560 | 38,055 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| 4 | [obra/superpowers](https://github.com/obra/superpowers) | 24,298 | 337,168 | Shell | An agentic skills framework &amp; software development methodology that works. |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 16,702 | 84,038 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. |
+| 6 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 14,533 | 73,148 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| 7 | [anthropics/skills](https://github.com/anthropics/skills) | 14,417 | 207,671 | Python | Public repository for Agent Skills |
+| 8 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 13,775 | 29,236 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的 |
+| 9 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 11,809 | 76,787 | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| 10 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 11,021 | 16,390 | Python | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |
+| 11 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 9,275 | 17,967 | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
+| 12 | [cursor/plugins](https://github.com/cursor/plugins) | 7,573 | 23,943 | TypeScript | Cursor plugin specification and official plugins |
+| 13 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 7,196 | 17,319 | TypeScript | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. |
+| 14 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 6,975 | 10,835 | Python | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
+| 15 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | 6,722 | 46,986 | Python | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
+| 16 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 6,663 | 58,524 | Shell | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| 17 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 4,695 | 71,574 | Rust | Truly independent web browser |
+| 18 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 4,486 | 7,384 | TypeScript | 94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export. |
